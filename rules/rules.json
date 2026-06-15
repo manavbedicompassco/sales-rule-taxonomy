@@ -1,0 +1,16 @@
+[
+  {
+    "rule_id": "R001",
+    "condition": {
+      "supply_type": "Inter-State"
+    },
+    "outcome": "GST Type = IGST"
+  },
+  {
+    "rule_id": "R002",
+    "condition": {
+      "product_category": "Cloud Services"
+    },
+    "outcome": "Apply Cloud Service Rules"
+  }
+]

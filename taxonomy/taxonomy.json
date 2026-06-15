@@ -1,0 +1,25 @@
+{
+  "seller_type": [
+    "Manufacturer",
+    "Distributor",
+    "Service Provider"
+  ],
+  "buyer_type": [
+    "Business Entity",
+    "Individual Consumer",
+    "Government Entity"
+  ],
+  "product_category": [
+    "Cloud Services",
+    "Software",
+    "Hardware"
+  ],
+  "supply_type": [
+    "Intra-State",
+    "Inter-State"
+  ],
+  "transaction_type": [
+    "Sale",
+    "Return"
+  ]
+}
